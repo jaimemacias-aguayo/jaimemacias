@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaime Macías | Postdoctoral Research Associate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Variables CSS */
+        :root {
+            --primary-color: #1F2A44;    /* Azul oscuro */
+            --accent-color: #637081;     /* Azul slate */
+            --bg-color: #FAF8F4;         /* Blanco crema */
+            --soft-bg: #D9CDBF;          /* Khaki claro */
+            --neutral-color: #B29A84;    /* Café claro */
+            --text-color: #333333;
+            --light-text: #FAF8F4;
+            --border-radius: 8px;
+            --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "Times New Roman", Times, serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+        
+        h1, h2, h3, h4, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 32px;
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-family: "Times New Roman", Times, serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .btn:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: var(--box-shadow);
+        }
+        
+        section {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background-color: var(--neutral-color);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            max-width: 700px;
+            margin: 30px auto 0;
+            font-style: italic;
+        }
+        
+        /* Header y Navegación */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: var(--primary-color);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--light-text);
+        }
+        
+        .logo span {
+            color: var(--soft-bg);
+        }
+        
+        nav ul {
+            display: flex;
+        }
+        
+        nav ul li {
+            margin-left: 40px;
+        }
+        
+        nav ul li a {
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            position: relative;
+            color: var(--light-text);
+            letter-spacing: 0.5px;
+        }
+        
+        nav ul li a:hover {
+            color: var(--soft-bg);
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--soft-bg);
+            transition: var(--transition);
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--light-text);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding-top: 180px;
+            background-color: var(--bg-color);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 70vh;
+        }
+        
+        .hero-content {
+            flex: 1;
+            padding-left: 40px;
+        }
+        
+        .hero-content h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+        
+        .hero-content .subtitle {
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            font-weight: 500;
+            margin-bottom: 25px;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-image {
+            flex: 1;
+            text-align: center;
+            position: relative;
+        }
+        
+        .profile-frame {
+            width: 380px;
+            height: 380px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 12px solid var(--soft-bg);
+            box-shadow: var(--box-shadow);
+            margin: 0 auto;
+            position: relative;
+            background-color: var(--soft-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .profile-frame:before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: -20px;
+            bottom: -20px;
+            border-radius: 50%;
+            border: 2px dashed var(--neutral-color);
+            opacity: 0.4;
+        }
+        
+        .profile-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+        }
+        
+        .profile-placeholder i {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            color: var(--neutral-color);
+        }
+        
+        .profile-placeholder p {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        
+        /* About Section */
+        .about {
+            background-color: var(--soft-bg);
+            position: relative;
+        }
+        
+        .about-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .about-content h2 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            text-align: center;
+        }
+        
+        .about-content p {
+            font-size: 1.2rem;
+            color: var(--text-color);
+            margin-bottom: 25px;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        /* Research Section */
+        .research {
+            background-color: var(--bg-color);
+        }
+        
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 35px;
+        }
+        
+        .research-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 35px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border-top: 5px solid var(--primary-color);
+        }
+        
+        .research-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--box-shadow);
+        }
+        
+        .research-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            min-height: 70px;
+        }
+        
+        .research-card p {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+        
+        .research-authors {
+            font-style: italic;
+            color: var(--neutral-color);
+            margin-bottom: 15px;
+            border-left: 3px solid var(--neutral-color);
+            padding-left: 10px;
+        }
+        
+        .research-status {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        
+        .status-published {
+            background-color: rgba(31, 42, 68, 0.1);
+            color: var(--primary-color);
+        }
+        
+        .status-submitted {
+            background-color: rgba(99, 112, 129, 0.1);
+            color: var(--accent-color);
+        }
+        
+        .status-in-progress {
+            background-color: rgba(178, 154, 132, 0.1);
+            color: var(--neutral-color);
+        }
+        
+        /* Teaching Section */
+        .teaching {
+            background-color: var(--soft-bg);
+        }
+        
+        .teaching-timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .teaching-timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background-color: var(--neutral-color);
+        }
+        
+        .teaching-item {
+            display: flex;
+            margin-bottom: 60px;
+            position: relative;
+        }
+        
+        .teaching-item:nth-child(odd) {
+            justify-content: flex-start;
+            padding-right: calc(50% + 40px);
+        }
+        
+        .teaching-item:nth-child(even) {
+            justify-content: flex-end;
+            padding-left: calc(50% + 40px);
+        }
+        
+        .teaching-content {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            position: relative;
+            border-left: 5px solid var(--primary-color);
+        }
+        
+        .teaching-item:nth-child(odd) .teaching-content:after {
+            content: '';
+            position: absolute;
+            right: -15px;
+            top: 30px;
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 15px 0 15px 15px;
+            border-color: transparent transparent transparent white;
+        }
+        
+        .teaching-item:nth-child(even) .teaching-content:after {
+            content: '';
+            position: absolute;
+            left: -15px;
+            top: 30px;
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 15px 15px 15px 0;
+            border-color: transparent white transparent transparent;
+        }
+        
+        .teaching-dot {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 25px;
+            height: 25px;
+            background-color: var(--primary-color);
+            border-radius: 50%;
+            border: 5px solid var(--soft-bg);
+            z-index: 1;
+        }
+        
+        .teaching-period {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .teaching-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+        
+        .teaching-content .institution {
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .teaching-content .evaluation {
+            color: var(--neutral-color);
+            font-weight: 600;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid var(--soft-bg);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            padding: 70px 0 30px;
+        }
+        
+        .footer-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .footer-logo {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .footer-logo span {
+            color: var(--soft-bg);
+        }
+        
+        .footer-contact {
+            margin: 30px 0;
+            font-size: 1.1rem;
+        }
+        
+        .footer-contact a {
+            color: var(--soft-bg);
+            transition: var(--transition);
+        }
+        
+        .footer-contact a:hover {
+            color: var(--light-text);
+        }
+        
+        .copyright {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-container {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            
+            .hero-content {
+                padding-left: 0;
+                margin-top: 50px;
+            }
+            
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .teaching-timeline:before {
+                left: 30px;
+            }
+            
+            .teaching-item:nth-child(odd),
+            .teaching-item:nth-child(even) {
+                justify-content: flex-start;
+                padding-left: 70px;
+                padding-right: 0;
+            }
+            
+            .teaching-dot {
+                left: 30px;
+            }
+            
+            .teaching-item:nth-child(odd) .teaching-content:after,
+            .teaching-item:nth-child(even) .teaching-content:after {
+                left: -15px;
+                right: auto;
+                border-width: 15px 15px 15px 0;
+                border-color: transparent white transparent transparent;
+            }
+            
+            .research-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            section {
+                padding: 80px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-content .subtitle {
+                font-size: 1.5rem;
+            }
+            
+            nav {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                background-color: var(--primary-color);
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+                padding: 20px;
+                transition: var(--transition);
+            }
+            
+            nav.active {
+                left: 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav ul li {
+                margin: 0 0 20px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .profile-frame {
+                width: 300px;
+                height: 300px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-content .subtitle {
+                font-size: 1.3rem;
+            }
+            
+            .profile-frame {
+                width: 250px;
+                height: 250px;
+            }
+            
+            .profile-placeholder i {
+                font-size: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Jaime<span>Macías</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#research">Research</a></li>
+                    <li><a href="#teaching">Teaching</a></li>
+                    <li><a href="CV - JAIME MACIAS.pdf" target="_blank" class="btn" style="padding: 8px 20px; margin-left: 10px;">Download CV</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-image">
+                <div class="profile-frame">
+                    <div class="profile-placeholder">
+                        <i class="fas fa-user-graduate"></i>
+                        <p>Photo Here</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1>Jaime Macías</h1>
+                <div class="subtitle">Postdoctoral Research Associate</div>
+                <p style="margin-bottom: 35px; font-size: 1.2rem; color: var(--accent-color); max-width: 600px;">
+                    Massachusetts Institute of Technology<br>
+                    Center for Transportation and Logistics
+                </p>
+                <a href="#about" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-content">
+                <h2>About</h2>
+                <p>Jaime Macías is a Postdoctoral Research Associate at the Massachusetts Institute of Technology's Center for Transportation and Logistics. He holds a Ph.D. in Engineering from the University of Cambridge, where his research focused on the economic value of digitalization in supply chain operations.</p>
+                <p>His academic journey includes an M.S. in International Supply Chain Management from the University of Exeter, where he graduated with Distinction and ranked first in his cohort, and a B.S. in Industrial Engineering from Escuela Superior Politécnica del Litoral (ESPOL) in Ecuador.</p>
+                <p>Prior to his doctoral studies, Jaime served as a Senior Lecturer and course coordinator for Supply Chain Management at ESPOL, where he taught various undergraduate and graduate courses in operations and supply chain management. He also has industry experience as Head of Planning and Supply at DUFERCO IPAC in Ecuador.</p>
+                <p>His research interests include digitalization of supply chain operations, low-cost digital solutions for SMEs, demand forecasting, and the integration of Industry 4.0 technologies with lean operations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="research" id="research">
+        <div class="container">
+            <div class="section-title">
+                <h2>Research</h2>
+                <p>Selected publications and ongoing research projects</p>
+            </div>
+            <div class="research-grid">
+                <div class="research-card">
+                    <h3>Valuing Real-Time Digital Monitoring for On-Time Operational Performance</h3>
+                    <p class="research-authors">Macias-Aguayo, J., McFarlane, D., & Dhada, M.</p>
+                    <p><strong>Status:</strong> <span class="research-status status-submitted">Submitted</span></p>
+                    <p><strong>Journal:</strong> Production and Operations Management</p>
+                    <p>This paper quantifies the economic value of real-time digital monitoring systems in improving on-time operational performance in supply chains.</p>
+                </div>
+                
+                <div class="research-card">
+                    <h3>Industry 4.0 and Lean Six Sigma Integration: A Systematic Review</h3>
+                    <p class="research-authors">Macias-Aguayo, J., Garcia-Castro, L., Barcia, K. F., McFarlane, D., & Abad-Moran, J. (2022)</p>
+                    <p><strong>Status:</strong> <span class="research-status status-published">Published</span></p>
+                    <p><strong>Journal:</strong> Applied Sciences, 12(22), 11321</p>
+                    <p>A comprehensive systematic review of barriers and enablers for integrating Industry 4.0 technologies with Lean Six Sigma methodologies.</p>
+                </div>
+                
+                <div class="research-card">
+                    <h3>How to Automate Operations Without Breaking the Bank</h3>
+                    <p class="research-authors">Macias-Aguayo, J., Saenz, M. J., & McFarlane, D. (2025)</p>
+                    <p><strong>Status:</strong> <span class="research-status status-published">Published</span></p>
+                    <p><strong>Journal:</strong> MIT Sloan Management Review</p>
+                    <p>Practice-oriented publication exploring low-cost digitalization strategies for small and medium-sized enterprises to automate their operations.</p>
+                </div>
+                
+                <div class="research-card">
+                    <h3>Integrating Exogenous Variables into Demand Forecasting</h3>
+                    <p class="research-authors">Macias-Aguayo, J., Jackson, I., Rocke, R., Zhang, L., & Saenz, M. J.</p>
+                    <p><strong>Status:</strong> <span class="research-status status-in-progress">In Progress</span></p>
+                    <p><strong>Target Journal:</strong> Management Science / M&SOM</p>
+                    <p>Research developing a value quantification approach for integrating exogenous variables into demand forecasting models.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching Section -->
+    <section class="teaching" id="teaching">
+        <div class="container">
+            <div class="section-title">
+                <h2>Teaching Experience</h2>
+                <p>Courses taught at leading academic institutions</p>
+            </div>
+            <div class="teaching-timeline">
+                <div class="teaching-item">
+                    <div class="teaching-dot"></div>
+                    <div class="teaching-content">
+                        <span class="teaching-period">Winter 2025</span>
+                        <h3>Analytical Methods for Supply Chain Management II</h3>
+                        <div class="institution">Massachusetts Institute of Technology</div>
+                        <p>Graduate course for the MS in Supply Chain Management program. Focused on advanced analytical techniques for supply chain optimization and decision-making.</p>
+                        <div class="evaluation">Instructor Evaluation: 6.40 / 7.00 | School Average: 6.00 / 7.00</div>
+                    </div>
+                </div>
+                
+                <div class="teaching-item">
+                    <div class="teaching-dot"></div>
+                    <div class="teaching-content">
+                        <span class="teaching-period">Fall 2022 & 2023</span>
+                        <h3>Data and Decision Science (DDS)</h3>
+                        <div class="institution">University of Cambridge</div>
+                        <p>Lecturer for the Manufacturing Engineering Tripos (MET) program. Covered data analysis techniques and decision-making frameworks for engineering applications.</p>
+                    </div>
+                </div>
+                
+                <div class="teaching-item">
+                    <div class="teaching-dot"></div>
+                    <div class="teaching-content">
+                        <span class="teaching-period">2018-2020</span>
+                        <h3>Forecasting and Inventory Control</h3>
+                        <div class="institution">Escuela Superior Politécnica del Litoral (ESPOL)</div>
+                        <p>Undergraduate course covering demand forecasting methods, inventory management techniques, and supply chain planning tools.</p>
+                        <div class="evaluation">Instructor Evaluation: 93.90 / 100 | School Average: 8.50 / 10.00</div>
+                    </div>
+                </div>
+                
+                <div class="teaching-item">
+                    <div class="teaching-dot"></div>
+                    <div class="teaching-content">
+                        <span class="teaching-period">2023</span>
+                        <h3>Fundamentals of Logistics and Supply Chains</h3>
+                        <div class="institution">Escuela Superior Politécnica del Litoral (ESPOL)</div>
+                        <p>Professional Master's course covering core concepts in logistics and supply chain management, with practical applications for industry professionals.</p>
+                        <div class="evaluation">Instructor Evaluation: 97.05 / 100 | School Average: 8.50 / 10.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">Jaime<span>Macías</span></div>
+            <p style="max-width: 600px; margin: 0 auto 20px; opacity: 0.9; font-size: 1.1rem;">
+                Postdoctoral Research Associate at MIT Center for Transportation and Logistics. 
+                Specializing in digitalization of supply chain operations and low-cost automation strategies.
+            </p>
+            <div class="footer-contact">
+                <p><i class="fas fa-envelope" style="margin-right: 8px;"></i> jmacias@mit.edu</p>
+                <p style="margin-top: 10px;">Massachusetts Institute of Technology | Cambridge, MA, USA</p>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Jaime Macías. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+        
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('#mainNav a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mainNav').classList.remove('active');
+            });
+        });
+        
+        // Smooth scrolling para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Header con scroll
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '15px 0';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.2)';
+            } else {
+                header.style.padding = '20px 0';
+                header.style.boxShadow = '0 2px 15px rgba(0, 0, 0, 0.15)';
+            }
+        });
+        
+        // Manejar la descarga del CV desde el menú
+        document.querySelector('nav a[href="CV - JAIME MACIAS.pdf"]').addEventListener('click', function(e) {
+            // Si el archivo no está disponible localmente, mostrar un mensaje
+            if(!this.getAttribute('href')) {
+                e.preventDefault();
+                alert('The file CV - JAIME MACIAS.pdf must be in the same folder as this HTML file. If you are using GitHub Pages, make sure to upload the PDF to the repository.');
+            }
+        });
+    </script>
+</body>
+</html>
